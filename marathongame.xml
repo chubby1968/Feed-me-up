@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.bungie.net/7/en/News/Marathon</id>
     <title>Bungie Marathon News</title>
-    <updated>2026-12-11T22:12:19.769Z</updated>
+    <updated>2026-12-12T20:55:37.377Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.bungie.net/7/en/News/favicon.ico</icon>
     <entry>
@@ -10,7 +10,7 @@
         <id>https://www.bungie.net/7/en/News/Article/symbiosis_to_evolved</id>
         <link href="https://www.bungie.net/7/en/News/Article/symbiosis_to_evolved"/>
         <updated>2026-12-11T22:12:19.377Z</updated>
-        <content type="html"><![CDATA[<div style="background-image: url(&quot;https://images.contentstack.io/v3/assets/blte410e3b15535c144/bltee69d8d88cd9faf6/6b1b5724dbadc9938a817e98/Symbiosis_Post_Blog_1920x1080.jpg&quot;);" class="NewsPreview_thumbnail__qKjFr"></div><div class="NewsPreview_text__zeNkF"><h4 class="NewsPreview_subtitle__XkXBS">Marching Ahead<span> – 7h</span></h4><h1 class="NewsPreview_title__tjwyh">From Symbiosis to Evolved</h1></div>]]></content>
+        <content type="html"><![CDATA[<div style="background-image: url(&quot;https://images.contentstack.io/v3/assets/blte410e3b15535c144/bltee69d8d88cd9faf6/6b1b5724dbadc9938a817e98/Symbiosis_Post_Blog_1920x1080.jpg&quot;);" class="NewsPreview_thumbnail__qKjFr"></div><div class="NewsPreview_text__zeNkF"><h4 class="NewsPreview_subtitle__XkXBS">Marching Ahead<span> – 12/11/2026</span></h4><h1 class="NewsPreview_title__tjwyh">From Symbiosis to Evolved</h1></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Marathon: Symbiosis Launch Blog]]></title>
